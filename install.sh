@@ -9,7 +9,7 @@ if [ -d ".solutions-architect" ]; then
   echo "INFO: .solutions-architect directory already exists, skipping clone"
 else
   echo "Cloning .solutions-architect repository..."
-  if ! git clone https://github.com/forefy/.solutions-architect > /dev/null 2>&1; then
+  if ! git clone https://github.com/haidarally/skills-.solutions-architect .solutions-architect > /dev/null 2>&1; then
     echo "ERROR: Failed to clone repository. Check your internet connection."
     exit 1
   fi

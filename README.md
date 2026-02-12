@@ -1,13 +1,13 @@
 # AI Agent Instructions for Technical Architecture Review
 
 <p align="center">
-<img alt="GitHub last commit" title="GitHub last commit" src="https://img.shields.io/github/last-commit/forefy/.solutions-architect">
+<img alt="GitHub last commit" title="GitHub last commit" src="https://img.shields.io/github/last-commit/haidarally/skills-.solutions-architect">
 </p>
 
 ## Quick Start
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/forefy/.solutions-architect/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/haidarally/skills-.solutions-architect/main/install.sh | bash
 ```
 
 The installer will prompt you to select your platform and automatically configure everything.
@@ -71,7 +71,7 @@ Skills are auto-installed to `.claude/skills/` and referenced by name:
 Or run as custom command:
 
 ```bash
-claude review
+/architect
 ```
 
 [Learn more about Claude Code](https://docs.anthropic.com/en/docs/developer-tools)
