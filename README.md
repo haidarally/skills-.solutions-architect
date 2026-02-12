@@ -7,7 +7,7 @@
 ## Quick Start
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/haidarally/skills-.solutions-architect/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/haidarally/skills-.solutions-architect/master/install.sh | bash
 ```
 
 The installer will prompt you to select your platform and automatically configure everything.
